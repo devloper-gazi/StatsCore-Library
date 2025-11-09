@@ -1,0 +1,8 @@
+{
+  "name": "statscore",
+  "version-string": "1.0.0",
+  "description": "Production-grade statistical special functions library for C/C++",
+  "homepage": "https://github.com/devloper-gazi/StatsCore-Library",
+  "license": "MIT",
+  "dependencies": []
+}
